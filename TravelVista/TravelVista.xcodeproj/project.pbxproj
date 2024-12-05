@@ -7,21 +7,43 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		424C31BB2B30919400279238 /* CustomCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424C31BA2B30919400279238 /* CustomCell.swift */; };
 		424C31BD2B30955E00279238 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424C31BC2B30955E00279238 /* DetailViewController.swift */; };
 		424C31C02B30A39B00279238 /* MapViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424C31BF2B30A39B00279238 /* MapViewController.swift */; };
 		424C31C42B30A72300279238 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424C31C32B30A72300279238 /* Model.swift */; };
 		424C31C62B30A76900279238 /* Source.json in Resources */ = {isa = PBXBuildFile; fileRef = 424C31C52B30A76900279238 /* Source.json */; };
 		424C31C82B30A78B00279238 /* Service.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424C31C72B30A78B00279238 /* Service.swift */; };
 		42B90C132B2A055B00779364 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B90C122B2A055B00779364 /* AppDelegate.swift */; };
-		42B90C172B2A055B00779364 /* ListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B90C162B2A055B00779364 /* ListViewController.swift */; };
 		42B90C1A2B2A055B00779364 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 42B90C182B2A055B00779364 /* Main.storyboard */; };
 		42B90C1C2B2A056000779364 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 42B90C1B2B2A056000779364 /* Assets.xcassets */; };
 		42B90C1F2B2A056000779364 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 42B90C1D2B2A056000779364 /* LaunchScreen.storyboard */; };
+		43395A122C8209CB00F89F5C /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43395A112C8209CB00F89F5C /* DetailView.swift */; };
+		43395A152C82116300F89F5C /* ListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43395A142C82116300F89F5C /* ListViewModel.swift */; };
+		4382F39B2C8B372700256F00 /* ServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4382F39A2C8B372700256F00 /* ServiceTests.swift */; };
+		4382F39D2C8B393200256F00 /* ListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4382F39C2C8B393200256F00 /* ListViewModelTests.swift */; };
+		4382F3A52C8B416A00256F00 /* TravelVistaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4382F3A42C8B416A00256F00 /* TravelVistaUITests.swift */; };
+		4382F3A72C8B416A00256F00 /* TravelVistaUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4382F3A62C8B416A00256F00 /* TravelVistaUITestsLaunchTests.swift */; };
+		438B2B5B2C80C7B90089A8B9 /* TitleViewSwiftUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 438B2B5A2C80C7B90089A8B9 /* TitleViewSwiftUI.swift */; };
+		438B2B5E2C80CB170089A8B9 /* ListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 438B2B5D2C80CB170089A8B9 /* ListView.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		4382F3952C8B36C200256F00 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 42B90C072B2A055A00779364 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 42B90C0E2B2A055B00779364;
+			remoteInfo = TravelVista;
+		};
+		4382F3A82C8B416A00256F00 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 42B90C072B2A055A00779364 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 42B90C0E2B2A055B00779364;
+			remoteInfo = TravelVista;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		424C31BA2B30919400279238 /* CustomCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomCell.swift; sourceTree = "<group>"; };
 		424C31BC2B30955E00279238 /* DetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DetailViewController.swift; sourceTree = "<group>"; };
 		424C31BF2B30A39B00279238 /* MapViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewController.swift; sourceTree = "<group>"; };
 		424C31C32B30A72300279238 /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
@@ -29,15 +51,38 @@
 		424C31C72B30A78B00279238 /* Service.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Service.swift; sourceTree = "<group>"; };
 		42B90C0F2B2A055B00779364 /* TravelVista.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TravelVista.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		42B90C122B2A055B00779364 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		42B90C162B2A055B00779364 /* ListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewController.swift; sourceTree = "<group>"; };
 		42B90C192B2A055B00779364 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		42B90C1B2B2A056000779364 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		42B90C1E2B2A056000779364 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		42B90C202B2A056000779364 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		43395A112C8209CB00F89F5C /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		43395A142C82116300F89F5C /* ListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewModel.swift; sourceTree = "<group>"; };
+		4382F3912C8B36C200256F00 /* TravelVistaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TravelVistaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4382F39A2C8B372700256F00 /* ServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceTests.swift; sourceTree = "<group>"; };
+		4382F39C2C8B393200256F00 /* ListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewModelTests.swift; sourceTree = "<group>"; };
+		4382F3A22C8B416A00256F00 /* TravelVistaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TravelVistaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4382F3A42C8B416A00256F00 /* TravelVistaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelVistaUITests.swift; sourceTree = "<group>"; };
+		4382F3A62C8B416A00256F00 /* TravelVistaUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelVistaUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		438B2B5A2C80C7B90089A8B9 /* TitleViewSwiftUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleViewSwiftUI.swift; sourceTree = "<group>"; };
+		438B2B5D2C80CB170089A8B9 /* ListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		42B90C0C2B2A055B00779364 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4382F38E2C8B36C200256F00 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4382F39F2C8B416A00256F00 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -51,8 +96,6 @@
 			isa = PBXGroup;
 			children = (
 				424C31BC2B30955E00279238 /* DetailViewController.swift */,
-				42B90C162B2A055B00779364 /* ListViewController.swift */,
-				424C31BA2B30919400279238 /* CustomCell.swift */,
 				424C31BF2B30A39B00279238 /* MapViewController.swift */,
 			);
 			path = Views;
@@ -72,6 +115,8 @@
 			isa = PBXGroup;
 			children = (
 				42B90C112B2A055B00779364 /* TravelVista */,
+				4382F3922C8B36C200256F00 /* TravelVistaTests */,
+				4382F3A32C8B416A00256F00 /* TravelVistaUITests */,
 				42B90C102B2A055B00779364 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -80,6 +125,8 @@
 			isa = PBXGroup;
 			children = (
 				42B90C0F2B2A055B00779364 /* TravelVista.app */,
+				4382F3912C8B36C200256F00 /* TravelVistaTests.xctest */,
+				4382F3A22C8B416A00256F00 /* TravelVistaUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -89,6 +136,8 @@
 			children = (
 				424C31C92B30ABE600279238 /* Model */,
 				424C31BE2B30956400279238 /* Views */,
+				43395A132C82114400F89F5C /* SwiftUIViewModel */,
+				438B2B5C2C80CAF00089A8B9 /* SwiftUIViews */,
 				42B90C122B2A055B00779364 /* AppDelegate.swift */,
 				42B90C182B2A055B00779364 /* Main.storyboard */,
 				42B90C1B2B2A056000779364 /* Assets.xcassets */,
@@ -96,6 +145,42 @@
 				42B90C202B2A056000779364 /* Info.plist */,
 			);
 			path = TravelVista;
+			sourceTree = "<group>";
+		};
+		43395A132C82114400F89F5C /* SwiftUIViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				43395A142C82116300F89F5C /* ListViewModel.swift */,
+			);
+			path = SwiftUIViewModel;
+			sourceTree = "<group>";
+		};
+		4382F3922C8B36C200256F00 /* TravelVistaTests */ = {
+			isa = PBXGroup;
+			children = (
+				4382F39A2C8B372700256F00 /* ServiceTests.swift */,
+				4382F39C2C8B393200256F00 /* ListViewModelTests.swift */,
+			);
+			path = TravelVistaTests;
+			sourceTree = "<group>";
+		};
+		4382F3A32C8B416A00256F00 /* TravelVistaUITests */ = {
+			isa = PBXGroup;
+			children = (
+				4382F3A42C8B416A00256F00 /* TravelVistaUITests.swift */,
+				4382F3A62C8B416A00256F00 /* TravelVistaUITestsLaunchTests.swift */,
+			);
+			path = TravelVistaUITests;
+			sourceTree = "<group>";
+		};
+		438B2B5C2C80CAF00089A8B9 /* SwiftUIViews */ = {
+			isa = PBXGroup;
+			children = (
+				438B2B5D2C80CB170089A8B9 /* ListView.swift */,
+				43395A112C8209CB00F89F5C /* DetailView.swift */,
+				438B2B5A2C80C7B90089A8B9 /* TitleViewSwiftUI.swift */,
+			);
+			path = SwiftUIViews;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -118,6 +203,42 @@
 			productReference = 42B90C0F2B2A055B00779364 /* TravelVista.app */;
 			productType = "com.apple.product-type.application";
 		};
+		4382F3902C8B36C200256F00 /* TravelVistaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4382F3992C8B36C200256F00 /* Build configuration list for PBXNativeTarget "TravelVistaTests" */;
+			buildPhases = (
+				4382F38D2C8B36C200256F00 /* Sources */,
+				4382F38E2C8B36C200256F00 /* Frameworks */,
+				4382F38F2C8B36C200256F00 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4382F3962C8B36C200256F00 /* PBXTargetDependency */,
+			);
+			name = TravelVistaTests;
+			productName = TravelVistaTests;
+			productReference = 4382F3912C8B36C200256F00 /* TravelVistaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4382F3A12C8B416A00256F00 /* TravelVistaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4382F3AA2C8B416A00256F00 /* Build configuration list for PBXNativeTarget "TravelVistaUITests" */;
+			buildPhases = (
+				4382F39E2C8B416A00256F00 /* Sources */,
+				4382F39F2C8B416A00256F00 /* Frameworks */,
+				4382F3A02C8B416A00256F00 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4382F3A92C8B416A00256F00 /* PBXTargetDependency */,
+			);
+			name = TravelVistaUITests;
+			productName = TravelVistaUITests;
+			productReference = 4382F3A22C8B416A00256F00 /* TravelVistaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -125,11 +246,19 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1500;
+				LastSwiftUpdateCheck = 1540;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
 					42B90C0E2B2A055B00779364 = {
 						CreatedOnToolsVersion = 15.0.1;
+					};
+					4382F3902C8B36C200256F00 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 42B90C0E2B2A055B00779364;
+					};
+					4382F3A12C8B416A00256F00 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 42B90C0E2B2A055B00779364;
 					};
 				};
 			};
@@ -147,6 +276,8 @@
 			projectRoot = "";
 			targets = (
 				42B90C0E2B2A055B00779364 /* TravelVista */,
+				4382F3902C8B36C200256F00 /* TravelVistaTests */,
+				4382F3A12C8B416A00256F00 /* TravelVistaUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -163,6 +294,20 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		4382F38F2C8B36C200256F00 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4382F3A02C8B416A00256F00 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -170,17 +315,50 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				438B2B5E2C80CB170089A8B9 /* ListView.swift in Sources */,
 				424C31C42B30A72300279238 /* Model.swift in Sources */,
+				438B2B5B2C80C7B90089A8B9 /* TitleViewSwiftUI.swift in Sources */,
 				424C31C82B30A78B00279238 /* Service.swift in Sources */,
-				42B90C172B2A055B00779364 /* ListViewController.swift in Sources */,
+				43395A122C8209CB00F89F5C /* DetailView.swift in Sources */,
 				424C31C02B30A39B00279238 /* MapViewController.swift in Sources */,
 				42B90C132B2A055B00779364 /* AppDelegate.swift in Sources */,
+				43395A152C82116300F89F5C /* ListViewModel.swift in Sources */,
 				424C31BD2B30955E00279238 /* DetailViewController.swift in Sources */,
-				424C31BB2B30919400279238 /* CustomCell.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4382F38D2C8B36C200256F00 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4382F39D2C8B393200256F00 /* ListViewModelTests.swift in Sources */,
+				4382F39B2C8B372700256F00 /* ServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4382F39E2C8B416A00256F00 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4382F3A72C8B416A00256F00 /* TravelVistaUITestsLaunchTests.swift in Sources */,
+				4382F3A52C8B416A00256F00 /* TravelVistaUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4382F3962C8B36C200256F00 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 42B90C0E2B2A055B00779364 /* TravelVista */;
+			targetProxy = 4382F3952C8B36C200256F00 /* PBXContainerItemProxy */;
+		};
+		4382F3A92C8B416A00256F00 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 42B90C0E2B2A055B00779364 /* TravelVista */;
+			targetProxy = 4382F3A82C8B416A00256F00 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		42B90C182B2A055B00779364 /* Main.storyboard */ = {
@@ -383,6 +561,76 @@
 			};
 			name = Release;
 		};
+		4382F3972C8B36C200256F00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.amandinecousin.TravelVistaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TravelVista.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TravelVista";
+			};
+			name = Debug;
+		};
+		4382F3982C8B36C200256F00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.amandinecousin.TravelVistaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TravelVista.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TravelVista";
+			};
+			name = Release;
+		};
+		4382F3AB2C8B416A00256F00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.amandinecousin.TravelVistaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TravelVista;
+			};
+			name = Debug;
+		};
+		4382F3AC2C8B416A00256F00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.amandinecousin.TravelVistaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TravelVista;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -400,6 +648,24 @@
 			buildConfigurations = (
 				42B90C242B2A056000779364 /* Debug */,
 				42B90C252B2A056000779364 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4382F3992C8B36C200256F00 /* Build configuration list for PBXNativeTarget "TravelVistaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4382F3972C8B36C200256F00 /* Debug */,
+				4382F3982C8B36C200256F00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4382F3AA2C8B416A00256F00 /* Build configuration list for PBXNativeTarget "TravelVistaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4382F3AB2C8B416A00256F00 /* Debug */,
+				4382F3AC2C8B416A00256F00 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
